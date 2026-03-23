@@ -5,6 +5,7 @@ import Home from './pages/Home'
 import Drift from './pages/Drift'
 import TimeAttack from './pages/TimeAttack'
 import Forza from './pages/Forza'
+import NotFound from './pages/NotFound'
 
 function App() {
 
@@ -14,8 +15,9 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/drift" element={<Drift />} />
-        <Route path="/time-attack" element={<TimeAttack />} />
+        <Route path="/timeattack" element={<TimeAttack />} />
         <Route path="/forza" element={<Forza />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
     </BrowserRouter>
   )
